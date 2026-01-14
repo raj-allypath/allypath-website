@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AllyPath - The Elite Entry Point for Allied Health. Bridging the gap between graduation and private practice. Connect with premium clinics or find top-tier student talent.">
+    <meta name="keywords" content="allied health, placement, recruitment, physiotherapy, occupational therapy, speech pathology, clinical placements, Melbourne">
+    <title>AllyPath | Bridging Allied Health Talent & Clinics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 5L8 15V35H16V25H24V35H32V15L20 5Z" fill="currentColor"/>
+                        <circle cx="20" cy="18" r="4" fill="white"/>
+                        <path d="M12 20C12 20 16 24 20 24C24 24 28 20 28 20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">Ally<span class="accent">Path</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#clinics">For Clinics</a></li>
+                <li><a href="#students">For Students</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="https://linkedin.com/company/allypath" target="_blank" class="linkedin-link">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-primary">Get Started</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">🚀 Now Accepting Pilot Partners</span>
+                <h1>The Elite Entry Point for <span class="gradient-text">Allied Health</span></h1>
+                <p class="hero-subtitle">Bridging the gap between graduation and private practice. We connect top-tier student talent with premium clinics across Melbourne.</p>
+                <div class="hero-ctas">
+                    <a href="#clinics" class="btn btn-primary btn-large">For Clinics</a>
+                    <a href="#students" class="btn btn-secondary btn-large">For Students</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Placements Made</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Success Rate</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="card-glow"></div>
+                    <div class="hero-card-content">
+                        <div class="hero-icon-grid">
+                            <div class="hero-icon-item">
+                                <div class="icon-circle">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                                    </svg>
+                                </div>
+                                <span>Physio</span>
+                            </div>
+                            <div class="hero-icon-item">
+                                <div class="icon-circle">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <path d="M12 6v6l4 2"/>
+                                    </svg>
+                                </div>
+                                <span>OT</span>
+                            </div>
+                            <div class="hero-icon-item">
+                                <div class="icon-circle">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                                        <line x1="12" x2="12" y1="19" y2="22"/>
+                                    </svg>
+                                </div>
+                                <span>Speech</span>
+                            </div>
+                            <div class="hero-icon-item">
+                                <div class="icon-circle">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                                        <circle cx="9" cy="7" r="4"/>
+                                        <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                    </svg>
+                                </div>
+                                <span>Podiatry</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="intro" id="about">
+        <div class="container">
+            <div class="intro-header">
+                <span class="section-badge">Introduction</span>
+                <h2>Connecting Passion with Purpose</h2>
+                <p>AllyPath reinvents how Allied Health professionals launch their careers, connecting graduating students with leading Melbourne clinics through our industry-proven framework.</p>
+            </div>
+            <div class="intro-grid">
+                <div class="intro-card">
+                    <div class="intro-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="m21 21-4.3-4.3"/>
+                        </svg>
+                    </div>
+                    <h3>Agency Recruitment</h3>
+                    <p>Pre-vetted candidates matched to your clinic's culture and clinical needs.</p>
+                </div>
+                <div class="intro-card">
+                    <div class="intro-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/>
+                            <path d="m9 12 2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h3>Placement Programs</h3>
+                    <p>Structured pathways that turn student placements into full-time hires.</p>
+                </div>
+                <div class="intro-card">
+                    <div class="intro-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+                        </svg>
+                    </div>
+                    <h3>NDIS & Private Focus</h3>
+                    <p>Specializing in high-growth sectors with demand for quality clinicians.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Shankar Section -->
+    <section class="founder" id="founder">
+        <div class="container">
+            <div class="founder-content">
+                <div class="founder-image">
+                    <div class="founder-image-wrapper">
+                        <div class="founder-placeholder">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="founder-badge">
+                        <span>10+ Years</span>
+                        <small>Industry Experience</small>
+                    </div>
+                </div>
+                <div class="founder-text">
+                    <span class="section-badge">Meet the Founder</span>
+                    <h2>Shankar</h2>
+                    <p class="founder-title">Allied Health Recruitment Specialist</p>
+                    <p class="founder-bio">With over a decade of experience as a specialist recruiter in the Allied Health space, Shankar has witnessed firsthand the challenges facing both clinics and graduating professionals.</p>
+                    <p class="founder-bio">Having placed hundreds of physiotherapists, occupational therapists, speech pathologists, and other allied health professionals across Melbourne's leading clinics, Shankar identified a critical gap: the disconnect between university training and clinic readiness.</p>
+                    <p class="founder-bio">AllyPath was born from this insight—a mission to create structured pathways that benefit everyone: clinics get clinic-ready talent, and students get meaningful career launches.</p>
+                    <div class="founder-credentials">
+                        <div class="credential">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>500+ Successful Placements</span>
+                        </div>
+                        <div class="credential">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>Deep Clinic Network</span>
+                        </div>
+                        <div class="credential">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                            <span>University Partnerships</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Clinics Section -->
+    <section class="clinics" id="clinics">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">For Clinics</span>
+                <h2>Access Pre-Vetted, Clinic-Ready Talent</h2>
+                <p>Stop gambling on new grads. Our AllyPath Framework ensures every candidate is prepared for Day 1 success.</p>
+            </div>
+            <div class="clinics-grid">
+                <div class="clinic-benefit">
+                    <div class="benefit-number">01</div>
+                    <h3>Reduce Hiring Risk</h3>
+                    <p>Students complete our prep program before placement, so you see their capabilities before committing.</p>
+                </div>
+                <div class="clinic-benefit">
+                    <div class="benefit-number">02</div>
+                    <h3>Lower Admin Burden</h3>
+                    <p>We handle supervision coordination, paperwork, and compliance—you focus on patient care.</p>
+                </div>
+                <div class="clinic-benefit">
+                    <div class="benefit-number">03</div>
+                    <h3>Success-Based Model</h3>
+                    <p>Only pay when a placement converts to hire. Aligned incentives, shared success.</p>
+                </div>
+                <div class="clinic-benefit">
+                    <div class="benefit-number">04</div>
+                    <h3>Culture Match</h3>
+                    <p>We assess personality, work style, and clinical interests to find your perfect fit.</p>
+                </div>
+            </div>
+            <div class="clinic-cta">
+                <div class="cta-card">
+                    <div class="cta-content">
+                        <h3>Clinic Capacity Audit</h3>
+                        <p>Take our 2-minute assessment to see if your clinic qualifies for our pilot program.</p>
+                    </div>
+                    <a href="#clinic-form" class="btn btn-primary">Start Audit</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Students Section -->
+    <section class="students" id="students">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-badge light">For Students</span>
+                <h2>Skip the Placement Lottery</h2>
+                <p>Secure placements in premium clinics with a dedicated pathway to full-time employment.</p>
+            </div>
+            <div class="students-features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3>Premium Placements</h3>
+                    <p>Access clinics that aren't advertised through university portals—exclusive to AllyPath students.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 20h9"/>
+                            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+                        </svg>
+                    </div>
+                    <h3>Career Prep Program</h3>
+                    <p>Our framework teaches what unis don't: clinic operations, patient communication, and business awareness.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="1" x2="12" y2="23"/>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                        </svg>
+                    </div>
+                    <h3>Employment Pathway</h3>
+                    <p>70% of our placement students receive job offers. Your placement is your extended interview.</p>
+                </div>
+            </div>
+            <div class="student-quiz">
+                <div class="quiz-card">
+                    <h3>Career Readiness Quiz</h3>
+                    <p>Find out how prepared you really are for private practice. Takes just 3 minutes.</p>
+                    <a href="#student-form" class="btn btn-accent">Take the Quiz</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimonials</span>
+                <h2>What Our Partners Say</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p>"Finally, a solution that understands clinic operations. The students we received were genuinely prepared."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MC</div>
+                        <div class="author-info">
+                            <strong>Melbourne Clinic</strong>
+                            <span>Practice Owner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p>"I was anxious about finding placement. AllyPath matched me with a clinic that aligned with my interests perfectly."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JS</div>
+                        <div class="author-info">
+                            <strong>Jessica S.</strong>
+                            <span>Physio Graduate 2024</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p>"The prep program covered everything my degree didn't. Now I understand how real clinics actually work."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-info">
+                            <strong>Michael K.</strong>
+                            <span>OT Graduate 2024</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Melbourne Focus Section -->
+    <section class="melbourne" id="melbourne">
+        <div class="container">
+            <div class="melbourne-content">
+                <div class="melbourne-text">
+                    <span class="section-badge">Melbourne Focus</span>
+                    <h2>Ready to Elevate Your Career or Your Team?</h2>
+                    <p>We're currently running an exclusive pilot program in the Greater Melbourne area, specifically targeting the Monash catchment.</p>
+                    <div class="melbourne-ctas">
+                        <a href="#clinic-form" class="btn btn-primary">For Clinics</a>
+                        <a href="#student-form" class="btn btn-secondary">For Students</a>
+                    </div>
+                </div>
+                <div class="melbourne-map">
+                    <div class="map-placeholder">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                        </svg>
+                        <span>Greater Melbourne Area</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Forms Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="forms-grid">
+                <!-- Clinic Form -->
+                <div class="form-card" id="clinic-form">
+                    <div class="form-header">
+                        <span class="form-badge clinic">For Clinics</span>
+                        <h3>Clinic Capacity Audit</h3>
+                        <p>See if your clinic qualifies for our pilot program.</p>
+                    </div>
+                    <form id="clinicForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="clinicName">Clinic Name</label>
+                            <input type="text" id="clinicName" name="clinicName" required placeholder="Your clinic name">
+                        </div>
+                        <div class="form-group">
+                            <label for="clinicContact">Contact Name</label>
+                            <input type="text" id="clinicContact" name="clinicContact" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="clinicEmail">Email</label>
+                            <input type="email" id="clinicEmail" name="clinicEmail" required placeholder="email@clinic.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="clinicPhone">Phone</label>
+                            <input type="tel" id="clinicPhone" name="clinicPhone" placeholder="04XX XXX XXX">
+                        </div>
+                        <div class="form-group">
+                            <label for="clinicDiscipline">Allied Health Disciplines</label>
+                            <select id="clinicDiscipline" name="clinicDiscipline">
+                                <option value="">Select primary discipline</option>
+                                <option value="physio">Physiotherapy</option>
+                                <option value="ot">Occupational Therapy</option>
+                                <option value="speech">Speech Pathology</option>
+                                <option value="podiatry">Podiatry</option>
+                                <option value="exercise">Exercise Physiology</option>
+                                <option value="multiple">Multiple Disciplines</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="clinicSize">Team Size</label>
+                            <select id="clinicSize" name="clinicSize">
+                                <option value="">How many clinicians?</option>
+                                <option value="1-5">1-5 clinicians</option>
+                                <option value="6-15">6-15 clinicians</option>
+                                <option value="16+">16+ clinicians</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Submit Audit</button>
+                    </form>
+                </div>
+
+                <!-- Student Form -->
+                <div class="form-card" id="student-form">
+                    <div class="form-header">
+                        <span class="form-badge student">For Students</span>
+                        <h3>Career Readiness Quiz</h3>
+                        <p>Discover how prepared you are for private practice.</p>
+                    </div>
+                    <form id="studentForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="studentName">Full Name</label>
+                            <input type="text" id="studentName" name="studentName" required placeholder="Your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="studentEmail">Email</label>
+                            <input type="email" id="studentEmail" name="studentEmail" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="studentUni">University</label>
+                            <select id="studentUni" name="studentUni">
+                                <option value="">Select your university</option>
+                                <option value="monash">Monash University</option>
+                                <option value="latrobe">La Trobe University</option>
+                                <option value="melbourne">University of Melbourne</option>
+                                <option value="deakin">Deakin University</option>
+                                <option value="acu">ACU</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="studentDiscipline">Your Discipline</label>
+                            <select id="studentDiscipline" name="studentDiscipline">
+                                <option value="">Select your discipline</option>
+                                <option value="physio">Physiotherapy</option>
+                                <option value="ot">Occupational Therapy</option>
+                                <option value="speech">Speech Pathology</option>
+                                <option value="podiatry">Podiatry</option>
+                                <option value="exercise">Exercise Physiology</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="studentYear">Year of Study</label>
+                            <select id="studentYear" name="studentYear">
+                                <option value="">Select year</option>
+                                <option value="3rd">3rd Year</option>
+                                <option value="4th">4th Year / Final Year</option>
+                                <option value="masters">Masters Student</option>
+                                <option value="recent">Recent Graduate</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="studentAnxiety">How anxious are you about finding work after graduation?</label>
+                            <select id="studentAnxiety" name="studentAnxiety">
+                                <option value="">Select level</option>
+                                <option value="low">Low - I'm confident</option>
+                                <option value="medium">Medium - Somewhat worried</option>
+                                <option value="high">High - Very anxious</option>
+                                <option value="critical">Critical - It keeps me up at night</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-accent btn-full">Get My Results</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 5L8 15V35H16V25H24V35H32V15L20 5Z" fill="currentColor"/>
+                                <circle cx="20" cy="18" r="4" fill="white"/>
+                                <path d="M12 20C12 20 16 24 20 24C24 24 28 20 28 20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Ally<span class="accent">Path</span></span>
+                    </a>
+                    <p>Bridging Allied Health Talent & Clinics</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#clinics">For Clinics</a></li>
+                            <li><a href="#students">For Students</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="https://linkedin.com/company/allypath" target="_blank">LinkedIn</a></li>
+                            <li><a href="mailto:hello@ally-path.com">hello@ally-path.com</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AllyPath. All rights reserved.</p>
+                <p>Melbourne, Australia</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
